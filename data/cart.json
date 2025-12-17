@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "productId": 1,
+    "name": "Hydra Glow Serum",
+    "image": "https://plumgoodness.com/cdn/shop/files/001_9013bf85-0761-4afd-80a3-878cf4665ce5.jpg",
+    "price": 899,
+    "quantity": 3
+  },
+  {
+    "id": 2,
+    "productId": 3,
+    "name": "Hydrating Facial Toner",
+    "image": "https://cdn.shopify.com/s/files/1/0609/6096/4855/files/SLIDE1_3949c556-b56a-460b-80dc-c8d8a75167ec.jpg",
+    "price": 549,
+    "quantity": 2
+  },
+  {
+    "id": 3,
+    "productId": 2,
+    "name": "Gentle Foam Cleanser",
+    "image": "https://www.vilvahstore.com/cdn/shop/files/1_25.jpg",
+    "price": 499,
+    "quantity": 2
+  }
+]
